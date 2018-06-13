@@ -1,6 +1,11 @@
 ### Curso
 
-**Fonte (link)**: https://matriculaweb.unb.br/graduacao/curso_rel.aspx?cod=4
+**Fonte (link)**: 
+|CAMPUS|FONTE|
+|DARCY RIBEIRO|https://matriculaweb.unb.br/graduacao/curso_rel.aspx?cod=1|
+|PLANALTINA|https://matriculaweb.unb.br/graduacao/curso_rel.aspx?cod=2|
+|CEILÂNDIA|https://matriculaweb.unb.br/graduacao/curso_rel.aspx?cod=3|
+|GAMA|https://matriculaweb.unb.br/graduacao/curso_rel.aspx?cod=4|
 
 | Atributo | Tipo           | Descrição |
 | ------------- |:-------------:| -----:|
