@@ -29,6 +29,31 @@
 | Atributo | Tipo           | Descrição |
 | ------------- |:-------------:| -----:|
 | Modalidade      | (Presencial, Distancia) | - |
-| Codigo     | INT     | - |
+| Código     | INT     | - |
 | Denominação | ENGENHARIA | Nome do curso |
 | Turno    | (Diurno, Noturno)    | - |
+
+***
+### Campus -> Curso -> Dados
+
+**Fonte**: 
+
+|Class | Atributo | Fonte - URL |
+| ---- | ------------- | ----- |
+| Curso | Código | https://matriculaweb.unb.br/graduacao/curso_dados.aspx?cod=<Curso.codigo>|
+
+**Tipo de dados**: 
+
+| Atributo | Tipo           | Descrição |
+| ------------- |:-------------:| -----:|
+|Grau	|(Bacharel, Licenciado)||
+|Limite mínimo de permanência	|INT||
+|Limite máximo de permanência	|INT||
+|Quantidade de créditos para formatura	|INT||
+|Quantidade mínima de créditos optativos na área de concentração	|INT||
+|Quantidade mínima de créditos optativos na área conexa	|INT||
+|Quantidade máxima de créditos no módulo livre	|INT||
+|Quantidade mínima de Horas em Atividade Complementar	|INT||
+|Quantidade máxima integralizada de Horas em Atividade Complementar	|INT||
+|Quantidade mínima de Horas em Atividade de Extensão	|INT||
+|Quantidade máxima integralizada de Horas em Atividade de Extensão	|INT||
