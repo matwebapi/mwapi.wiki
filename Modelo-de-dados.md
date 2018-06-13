@@ -4,7 +4,7 @@
 **Fonte**:
 
 
-|  | End point |
+|  | Fonte - URL |
 | ------------- |:-------------:|
 | (clicando em "Curso") | https://matriculaweb.unb.br/graduacao/ |
 | (Darcy Ribeiro, Ceilândia, Gama, Planaltina) | https://www.unb.br/campi?menu=424 |
@@ -20,7 +20,7 @@
 
 **Fonte**: 
 
-|Class | Atributo | End point |
+|Class | Atributo | Fonte - URL |
 | ---- | ------------- | ----- |
 | Campus | Codigo | https://matriculaweb.unb.br/graduacao/curso_rel.aspx?cod=<Campus.codigo>|
 
