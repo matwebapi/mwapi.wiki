@@ -21,7 +21,7 @@
 **Fonte**: 
 
 |Class | Atributo | End point |
-| ---- | ------------- |:-------------:|
+| ---- | ------------- | ----- |
 | Campus | Codigo | https://matriculaweb.unb.br/graduacao/curso_rel.aspx?cod=<Campus.codigo>|
 
 **Tipo de dados**: 
