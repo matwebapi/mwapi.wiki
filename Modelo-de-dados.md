@@ -47,13 +47,13 @@
 | Atributo | Tipo           | Descrição |
 | ------------- |:-------------:| -----:|
 |Grau	|(Bacharel, Licenciado)||
-|Limite mínimo de permanência	|INT||
-|Limite máximo de permanência	|INT||
-|Quantidade de créditos para formatura	|INT||
-|Quantidade mínima de créditos optativos na área de concentração	|INT||
-|Quantidade mínima de créditos optativos na área conexa	|INT||
-|Quantidade máxima de créditos no módulo livre	|INT||
-|Quantidade mínima de Horas em Atividade Complementar	|INT||
-|Quantidade máxima integralizada de Horas em Atividade Complementar	|INT||
-|Quantidade mínima de Horas em Atividade de Extensão	|INT||
-|Quantidade máxima integralizada de Horas em Atividade de Extensão	|INT||
+|Min_Permanência	|INT|Limite mínimo de permanência|
+|Max_Permanência|INT|Limite máximo de permanência	|
+|TotalCreditos	|INT|Quantidade de créditos para formatura|
+|OPT_Concentração	|INT|Quantidade mínima de créditos optativos na área de concentração|
+|OPT_Conexo|INT|Quantidade mínima de créditos optativos na área conexa	|
+|Max_Módulo_Livre	|INT|Quantidade máxima de créditos no módulo livre|
+|Min_Atividade_Complementar	|INT|Quantidade mínima de Horas em Atividade Complementar|
+|Max_Atividade_Complementar	|INT|Quantidade máxima integralizada de Horas em Atividade Complementar|
+|Min_Atividade_Extensão	|INT|Quantidade mínima de Horas em Atividade de Extensão|
+|Max_Atividade_Extensão	|INT|Quantidade máxima integralizada de Horas em Atividade de Extensão|
