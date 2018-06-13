@@ -4,7 +4,7 @@
 **Fonte**:
 
 
-| Campus.name | End point |
+|  | End point |
 | ------------- |:-------------:|
 | (clicando em "Curso") | https://matriculaweb.unb.br/graduacao/ |
 | (Darcy Ribeiro, Ceilândia, Gama, Planaltina) | https://www.unb.br/campi?menu=424 |
@@ -16,16 +16,13 @@
 | Codigo     | INT     | Identificador único (PK) |
 | Nome | (Darcy Ribeiro, Ceilândia, Gama, Planaltina) | - |
 ***
-### Curso
+### Campus -> Curso
 
 **Fonte**: 
 
-| Campus.name | End point |
-| ------------- |:-------------:|
-| Darcy Ribeiro | https://matriculaweb.unb.br/graduacao/curso_rel.aspx?cod=1|
-| Planaltina | https://matriculaweb.unb.br/graduacao/curso_rel.aspx?cod=2|
-| Ceilância | https://matriculaweb.unb.br/graduacao/curso_rel.aspx?cod=3|
-| Gama | https://matriculaweb.unb.br/graduacao/curso_rel.aspx?cod=4|
+|Class | Atributo | End point |
+| ---- | ------------- |:-------------:|
+| Campus | Codigo | https://matriculaweb.unb.br/graduacao/curso_rel.aspx?cod=<Campus.codigo>|
 
 **Tipo de dados**: 
 
