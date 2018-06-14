@@ -1,5 +1,5 @@
 
-<p aligh="center">A universidade de Brasilia é composta por 4 campus: Campus Darcy Ribeiro, Campus Gama, Campus Planaltina e Campus Ceilândia. </p>
+<p aligh="justify">A universidade de Brasilia é composta por 4 campus: Campus Darcy Ribeiro, Campus Gama, Campus Planaltina e Campus Ceilândia. </p>
 
 ### Campus
 
@@ -8,8 +8,8 @@
 
 |  | Fonte - URL | Descrição | 
 | ------------- |:-------------:|:---------------:|
-| (clicando em "Curso") | https://matriculaweb.unb.br/graduacao/ | <p aligh="center"> Essa página mostra os 4 campus da UnB </p> |
-| (Darcy Ribeiro, Ceilândia, Gama, Planaltina) | https://www.unb.br/campi?menu=424 | <p aligh="center"> Página da UnB mostrando as informações sobre cada campus </p> |
+| (clicando em "Curso") | https://matriculaweb.unb.br/graduacao/ | <p aligh="justify"> Essa página mostra os 4 campus da UnB </p> |
+| (Darcy Ribeiro, Ceilândia, Gama, Planaltina) | https://www.unb.br/campi?menu=424 | <p aligh="justify"> Página da UnB mostrando as informações sobre cada campus </p> |
 
 **Tipo de dados**: 
 
@@ -22,7 +22,7 @@
 
 ### Departamentos
 
-<p aligh="center"> Os 4 campus possuem seus departamentos com suas respectivas matérias. Os campus FGA, FUP e FCE são campus mais novos e até o momento possuem apenas um departamento. Já o campus Darcy possui um total de 76 departamentos. </p>
+<p aligh="justify"> Os 4 campus possuem seus departamentos com suas respectivas matérias. Os campus FGA, FUP e FCE são campus mais novos e até o momento possuem apenas um departamento. Já o campus Darcy possui um total de 76 departamentos. </p>
 
 **Tipo de dados**: 
 
@@ -34,7 +34,7 @@
 
 ### Matérias
 
-<p align="center"> As matérias foram separadas por departamentos para facilitar o uso dos dados. </p>
+<p align="justify"> As matérias foram separadas por departamentos para facilitar o uso dos dados. </p>
 
 **Tipo de dados**: 
 
