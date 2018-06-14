@@ -26,8 +26,8 @@
 
 **Tipo de dados**: 
 
-| Atributo | Tipo           | Descrição |
-| ------------- |:-------------:| :-------------:|
+| Atributo | Tipo           | Descrição | Quantidade de Departamentos |
+| ------------- |:-------------:| :-------------:| :-------------:|
 | Código     | INT     | Identificador único (PK) |
-| Sigla      | String        |  <ul> <li> Darcy Ribeiro - Darcy </li> <li> Faculdade Ceilândia - FCE </li> <li> Faculdade Gama - FGA </li> <li> Faculdade Planaltina - FUP </li> </ul>|
-| Denominação | (Darcy Ribeiro, Ceilândia, Gama, Planaltina) | - |
+| Sigla      | String        |  <ul> <li> Darcy Ribeiro - Darcy </li> <li> Faculdade Ceilândia - FCE </li> <li> Faculdade Gama - FGA </li> <li> Faculdade Planaltina - FUP </li> </ul>| <ul> <li> Darcy Ribeiro - 76 </li> <li> Faculdade Ceilândia - 1 </li> <li> Faculdade Gama - 1 </li> <li> Faculdade Planaltina - 1 </li> </ul>
+| Denominação | (Darcy Ribeiro, Ceilândia, Gama, Planaltina) | - | - |
