@@ -34,7 +34,7 @@
 
 ### Matérias
 
-<p align="center"> As matérias foram separadas por departamentos para facilitar o uso dos dados.
+<p align="center"> As matérias foram separadas por departamentos para facilitar o uso dos dados. </p>
 
 **Tipo de dados**: 
 
