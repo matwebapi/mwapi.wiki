@@ -2,10 +2,10 @@
 
 ### **Descrição**
 - [Home](https://github.com/matwebapi/mwapi/wiki)
-- [Proposta de Trabalho](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/Proposta)
+- [Proposta de Trabalho](#)
 
 ### **Artefatos Técnicos**
-- [Diagrama de Classe](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/Diagrama-de-Classe)
+- [Diagrama de Classe](#)
 - [Diagrama de Pacotes](#)
 
 ### **Arquitetura**
