@@ -14,9 +14,11 @@
 **Tipo de dados**: 
 
 | Atributo | Tipo           | Descrição |
-| ------------- |:-------------:| -----:|
-| Codigo     | INT     | Identificador único (PK) |
-| Nome | (Darcy Ribeiro, Ceilândia, Gama, Planaltina) | - |
+| ------------- |:-------------:| :-------------:|
+| Código     | INT     | Identificador único (PK) |
+| Sigla      | String        |  <ul> <li> Darcy Ribeiro - Darcy </li> <li> Faculdade Ceilândia - FCE </li> <li> Faculdade Gama - FGA </li> <li> Faculdade Planaltina - FUP </li> </ul>|
+| Denominação | (Darcy Ribeiro, Ceilândia, Gama, Planaltina) | - |
+
 ***
 ### Campus -> Curso
 
@@ -29,7 +31,7 @@
 **Tipo de dados**: 
 
 | Atributo | Tipo           | Descrição |
-| ------------- |:-------------:| -----:|
+| ------------- |:-------------:|:-------------:|
 | Modalidade      | (Presencial, Distancia) | - |
 | Código     | INT     | - |
 | Denominação | ENGENHARIA | Nome do curso |
