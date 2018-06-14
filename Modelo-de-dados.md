@@ -31,3 +31,16 @@
 | Código     | INT     | Identificador único (PK) |
 | Sigla      | String        |  <ul> <li> Darcy Ribeiro - Darcy </li> <li> Faculdade Ceilândia - FCE </li> <li> Faculdade Gama - FGA </li> <li> Faculdade Planaltina - FUP </li> </ul>| <ul> <li> Darcy Ribeiro - 76 </li> <li> Faculdade Ceilândia - 1 </li> <li> Faculdade Gama - 1 </li> <li> Faculdade Planaltina - 1 </li> </ul>
 | Denominação | (Darcy Ribeiro, Ceilândia, Gama, Planaltina) | - | - |
+
+### Matérias
+
+<p align="center"> As matérias foram separadas por departamentos para facilitar o uso dos dados.
+
+**Tipo de dados**: 
+
+| Atributo | Tipo           | Descrição | 
+| ------------- |:-------------:| :-------------:| 
+| Sigla do Departamento      | String     | Forma de identificação das matérias por meio das siglas do departamento |
+| Código do Departamento     | INT     | Identificador único (FK) |
+| Código da Disciplina       | INT     | Identificador único (PK) |
+| Matéria                    | String     | Nome da Disciplina |
