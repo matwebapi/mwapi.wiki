@@ -22,7 +22,6 @@
 
 <p aligh="center" Os 4 campus possuem seus departamentos com suas respectivas matérias. Os campus FGA, FUP e FCE são campus mais novos e até o momento possuem apenas um departamento. Já o campus Darcy possui um total de 76 departamentos. </p>
 
-sdasdsa
 ***
 ### Campus -> Curso
 
