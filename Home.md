@@ -1,7 +1,7 @@
 
 <img src="https://raw.githubusercontent.com/wiki/matwebapi/mwapi/imgs/unb.png">
 
-<p align = "justify"> O MwAPI tem o objetivo de facilitar a utilização dos dados da página do <a href="https://matriculaweb.unb.br/">Matrícula Web</p> para projetos futuros, por meio de JSONs.
+<p align = "justify"> O MwAPI tem o objetivo de facilitar a utilização dos dados da página do <a href="https://matriculaweb.unb.br/">Matrícula Web</a> para projetos futuros, por meio de JSONs.</p>
 
 <p align = "justify">A API será desenvolvida durante a disciplina de Desenho de Software, do curso de Engenharia de Software da Universidade de Brasília (Faculdade do Gama) no primeiro semestre de 2018. </p>
 
