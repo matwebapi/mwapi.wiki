@@ -13,7 +13,7 @@
 - [Arquitetura](#)
 - [Como usar](#)
 - [Documentação](#)
-- [Modelagem dos Dados](#)
+- [Modelagem dos Dados](https://github.com/matwebapi/mwapi/wiki/Modelo-de-dados)
 
 ### **Padrões utilizados**
 
