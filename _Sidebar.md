@@ -5,7 +5,7 @@
 - [Proposta de Trabalho](#)
 
 ### **Artefatos Técnicos**
-- [Diagrama de Classe](#)
+- [Diagrama de Classe](https://github.com/matwebapi/mwapi/wiki/Diagrama-de-Classes)
 - [Diagrama de Pacotes](#)
 
 ### **Arquitetura**
