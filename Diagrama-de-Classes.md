@@ -2,6 +2,6 @@ O diagrama de classe deste projeto tem por objetivo demonstrar a estrutura do pr
 
 ### Versão 0.1
 
-<img src="https://raw.githubusercontent.com/wiki/matwebapi/mwapi/imgs/unb.png">
+<img src="https://raw.githubusercontent.com/wiki/matwebapi/mwapi/imgs/diagramaDeClasse.png">
 
-[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/matwebapi/mwapi/imgs/unb.png)
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/matwebapi/mwapi/imgs/diagramaDeClasse.png)
