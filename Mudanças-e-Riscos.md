@@ -1,5 +1,3 @@
-# Mudanças e Riscos
-
 Ao analisar os fatores e o ambiente ao redor da realização do projeto foram encontrados  
 os seguintes riscos possíveis:  
 * abandono da disciplina por parte de algum membro, devido a baixa possibilidade de aprovação;  
