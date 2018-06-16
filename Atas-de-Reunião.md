@@ -15,4 +15,4 @@
 * Finalização da criação dos _Jsons_ referentes aos dados do Matrícula Web
 * Início da elaboração da documentação do projeto
 * Elaboração do Diagrama de Classes
-* Identificação dos padrões 
+* Identificação dos padrões _Pipers and Filters_ e _Strategy_
