@@ -25,4 +25,4 @@
 - [Configuração](#)
 - [Metodologia](#)
 - [Atas de Reunião](#)
-- [Mudanças e Riscos](#)
+- [Mudanças e Riscos](https://github.com/matwebapi/mwapi/wiki/Mudan%C3%A7as-e-Riscos)
