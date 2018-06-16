@@ -11,3 +11,13 @@ os seguintes riscos possíveis:
 * dificuldade no cumprimento de prazos estabelecidos;
 * dificuldade em seguir a metodologia estabelecida a risca;
 
+## Gerenciamento de riscos
+
+ **Risco/Mudança** | **Descrição** | **Ação**
+------------------ |-------------- | ----------
+ Escopo do Projeto | |
+ Comunicação da Equipe | |
+ nível de conhecimento | |
+ Cumprimento de prazos | |
+ Metodologia de trabalho | |
+
