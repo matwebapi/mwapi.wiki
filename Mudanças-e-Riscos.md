@@ -15,9 +15,9 @@ os seguintes riscos possíveis:
 
  **Risco/Mudança** | **Descrição** | **Ação**
 ------------------ |-------------- | ----------
- Escopo do Projeto | |
- Comunicação da Equipe | |
- nível de conhecimento | |
+ Escopo do Projeto | Dificuldade em definir um escopo de projeto suficiente para atender a demanda de criação de uma API como solicitada para o trabalho | O grupo seguiu o processo de criação de uma API visando colaborar de forma coerente com o exigido para o projeto
+ Comunicação da Equipe | Possibilidade de haver falta ou dificuldade de comunicação entre os membros da equipe, de modo a prejudicar o andamento do projeto | A equipe procurou realizar reuniões remotas via _hangouts_ e encontros ao final das aulas da disciplina
+ Nível de conhecimento | Nível de conhecimento sobre a tecnologia desbalanceado entre os membros da equipe podendo dificultar o andamento do projeto ou sobrecarregar alguns membros mais que outros | A equipe realizou a divisão dos membros em duas frentes para que pudesse haver colaboração e aprendizado entre os colegas
  Cumprimento de prazos | |
  Metodologia de trabalho | |
 
