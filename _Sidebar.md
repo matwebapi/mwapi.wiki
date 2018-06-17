@@ -18,7 +18,7 @@
 ### **Padrões utilizados**
 
 - [Pipers and Filters](https://github.com/matwebapi/mwapi/wiki/Pipers-And-Filters)
-- [Strategy](#)
+- [Strategy](https://github.com/matwebapi/mwapi/wiki/Strategy)
 
 
 ### **Artefatos Gerenciais**
