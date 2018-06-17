@@ -16,3 +16,13 @@
 * Início da elaboração da documentação do projeto
 * Elaboração do Diagrama de Classes
 * Identificação dos padrões _Pipers and Filters_ e _Strategy_
+
+## Reunião dia 14/06
+**Local:** FGA, 20:00  
+**Participantes:**  Filipe Barcelos, Victor Hugo, Marlon Mendes, Rafael Bragança, Emanoel Belchior 
+**Objetivos:** Verificar as documentações pendentes  
+**Decisões:**  
+* Fazer o diagrama de pacotes
+* Complementar as atas de reuniões
+* Explicar os padrões encontrados e implementados no projeto
+* Criação dos documentos de modelagem dos dados e proposta de trabalho
