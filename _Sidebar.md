@@ -29,4 +29,4 @@
 
 ### **Sprints**
 - [Sprint 1](https://github.com/matwebapi/mwapi/wiki/Sprint-01)
-- [Sprint 2](#)
+- [Sprint 2](https://github.com/matwebapi/mwapi/wiki/Sprint-02)
