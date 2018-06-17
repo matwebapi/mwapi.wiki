@@ -33,4 +33,5 @@
 	<li> Configuração do Swagger </li>
 	<li> Diagrama de Classes </li>
         <li> Documento de Proposta de Trabalho </li>
+        <li> Modelagem de Dados </li>
 </ul>
