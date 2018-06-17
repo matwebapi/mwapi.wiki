@@ -33,5 +33,5 @@
 	<li> Metodologia </li>
 	<li> Diagrama de Pacotes </li>
         <li> Documento de Configuração </li>
-        <li> Modelagem de Dados </li>
+        <li> Arquitetura </li>
 </ul>
