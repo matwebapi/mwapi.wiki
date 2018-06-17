@@ -2,7 +2,7 @@
 
 ### Período
 
-<b>Duração: </b> 03/06 a 09/03 <br>
+<b>Duração: </b> 03/06 a 09/06 <br>
 
 ### Reunião
 
@@ -22,7 +22,7 @@
 
 <b>Horário:</b> 16:00 ás 18:00
 
-<p align="justify"><b>Descrição:</b> Areunião ocorreu na sexta feira com o objetivo de separar as equipes em times de trabalho e definir as responsabilidades e tarefas para a interação em questão. </p>
+<p align="justify"><b>Descrição:</b> A reunião ocorreu na sexta feira com o objetivo de separar as equipes em times de trabalho e definir as responsabilidades e tarefas para a interação em questão. </p>
 
 ### Backlog
 
