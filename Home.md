@@ -10,7 +10,7 @@
 
 | Nome |  E-mail  |   Github  |  
 |:---:|:---:|:---:|
-|Emanoel Belchior|belchior.emanoel@gmail.com|[@Nukdown](https://github.com/nukdown/)| 
+|Emanoel Belchior|nukdown@aluno.unb.br|[@Nukdown](https://github.com/nukdown/)| 
 |Filipe Coelho|filipekn4@gmail.com|[@FilipeKN4](https://github.com/FilipeKN4)| 
 |Marlon Mendes |marlonciriatico@gmail.com|[@marlonbymendes](https://github.com/marlonbymendes)|  
 |Rafael Bragança|rabragancaunb@gmail.com|[@rafaelbrg](https://github.com/rafaelbrg)

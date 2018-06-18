@@ -1,4 +1,4 @@
-## Reunião dia 31/05
+## Reunião dia 01/06
 **Local:** Hangouts, 16:00  
 **Participantes:**  Filipe Barcelos, Victor Hugo, Marlon Mendes, Rafael Bragança, Emanoel Belchior 
 **Objetivos:** Alinhamento da equipe quanto ao tema do trabalho e divisão das frentes de trabalho  
