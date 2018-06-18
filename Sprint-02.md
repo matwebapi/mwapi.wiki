@@ -11,6 +11,7 @@
 |Nome|Presente|
 |----|----|
 |Emanoel Belchior|:heavy_check_mark:|
+|Emanoel Belchior|:heavy_check_mark:|
 |Filipe Coelho|:heavy_check_mark:|
 |Marlon Mendes|:heavy_check_mark:|
 |Rafael Bragança|:heavy_check_mark:|
@@ -28,6 +29,7 @@
 
 <ul>
 	<li> Jsons de Cursos do Matrícula Web </li>
+        <li> Empacotar a biblioteca para o PIP3</li>
 	<li> Ata de Reuniões </li>	
 	<li> Documentação dos padrões utilizados </li>
 	<li> Metodologia </li>
