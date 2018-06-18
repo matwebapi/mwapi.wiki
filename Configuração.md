@@ -24,3 +24,11 @@ Foi orientado aos membros da equipe a realização de commits utilizando como id
 ------------ | -----------------  
 | Master | Para adicionar conteúdo a esta _branch_ deve ser realizado um _pull request_ que não ofereça conflitos e adicione defeitos dentro da versão principal do _software_ | 
 | Demais | Pode-se adicionar conteúdo sem a necessidade de revisão em relação a _branch master_, porém respeitando uma versão sem a adição de defeitos |
+
+### Versionamento 
+Realizado através da ferramenta _Github_ [neste]() repositório.
+
+## Repositório (Wiki)
+
+### Versionamento 
+O versionamento da documentação do projeto foi realizada [neste]() repositório utilizando o _Github_.
