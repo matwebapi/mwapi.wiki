@@ -8,9 +8,11 @@ Por exemplo, para a url `api/campi/` a classe `CampiViewSet` era responsável po
 
 ### Facade Purista
 
-![Facade](imgs/Facade.png)
+![Facade_purista](imgs/Facade_purista.png)
 
 ### Facade implementado
+
+![Facade_implementado](imgs/Facade.png)
 
 ### Referências bibliográficas
 
