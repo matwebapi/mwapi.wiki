@@ -7,6 +7,7 @@
 ### **Artefatos Técnicos**
 - [Diagrama de Classe](https://github.com/matwebapi/mwapi/wiki/Diagrama-de-Classes)
 - [Diagrama de Pacotes](https://github.com/matwebapi/mwapi/wiki/Diagrama-de-Pacotes)
+- [Diagrama de Componentes](https://github.com/matwebapi/mwapi/wiki/Diagrama-de-Componentes)
 
 ### **Arquitetura**
 
