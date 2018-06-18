@@ -12,3 +12,15 @@ Os itens de configuração especificados para o projeto são o código fonte, qu
 | Github | Utilizado para hospedagem do código fonte e documentação do projeto. |
 | Telegram | Sistema utilizado para comunicação entre os membros da Equipe |
 | Astah | Ferramenta para modelagem dos diagramas UML construídos pela equipe |
+
+## Repositório (Código)
+
+### Política de Commits
+Foi orientado aos membros da equipe a realização de commits utilizando como idioma padrão o inglês. Além disso, as adições devem sempre ser realizadas com mensagens curtas e uma explicação rápida sobre o conteúdo adicionado.
+
+### Política de aprovação
+
+| _Branch_ | Descrição |
+------------ | -----------------  
+| Master | Para adicionar conteúdo a esta _branch_ deve ser realizado um _pull request_ que não ofereça conflitos e adicione defeitos dentro da versão principal do _software_ | 
+| Demais | Pode-se adicionar conteúdo sem a necessidade de revisão em relação a _branch master_, porém respeitando uma versão sem a adição de defeitos |
