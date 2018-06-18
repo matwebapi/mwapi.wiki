@@ -24,7 +24,7 @@
 
 
 ### **Artefatos Gerenciais**
-- [Configuração](#)
+- [Configuração](https://github.com/matwebapi/mwapi/wiki/Configura%C3%A7%C3%A3o)
 - [Metodologia](https://github.com/matwebapi/mwapi/wiki/Metodologia)
 - [Atas de Reunião](https://github.com/matwebapi/mwapi/wiki/Atas-de-Reuni%C3%A3o)
 - [Mudanças e Riscos](https://github.com/matwebapi/mwapi/wiki/Mudan%C3%A7as-e-Riscos)
