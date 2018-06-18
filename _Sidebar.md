@@ -19,6 +19,8 @@
 
 - [Pipers and Filters](https://github.com/matwebapi/mwapi/wiki/Pipers-And-Filters)
 - [Strategy](https://github.com/matwebapi/mwapi/wiki/Strategy)
+- [Factory Method](https://github.com/matwebapi/mwapi/wiki/Factory-Method)
+- [Facade](https://github.com/matwebapi/mwapi/wiki/Facade)
 
 
 ### **Artefatos Gerenciais**
