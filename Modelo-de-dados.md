@@ -44,3 +44,16 @@
 | Código do Departamento     | INT     | Identificador único (FK) |
 | Código da Disciplina       | INT     | Identificador único (PK) |
 | Matéria                    | String     | Nome da Disciplina |
+
+### Cursos
+
+<p align="justify"> Os cursos foram separados por campus com o objetivo de tornar os dados mais fáceis de se utilizar. </p>
+
+**Tipo de dados**: 
+
+| Atributo | Tipo           | Descrição | 
+| ------------- |:-------------:| :-------------:| 
+| Modalidade | String     | Identifica a forma como o curso é realizado |
+| Código | INT     | Identificador único do curso (PK) |
+| Denominação| String     | Nome do Curso |
+| Turno| String     | Período do dia em que as alunos realizam as disciplinas |
