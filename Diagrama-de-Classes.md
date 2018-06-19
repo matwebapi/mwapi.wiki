@@ -8,8 +8,14 @@ O diagrama de classe deste projeto tem por objetivo demonstrar a estrutura do pr
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/matwebapi/mwapi/imgs/diagramaDeClasse.png)
 
 
-### Versão 0.1
+
 ### Diagrama de Classe - Django-Rest API
+## Versão 0.1
 <img src="https://raw.githubusercontent.com/wiki/matwebapi/mwapi/DiagramaClasseDjango.png">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/matwebapi/mwapi/DiagramaClasseDjango.png)
+
+## Versão 0.2
+<img src="https://raw.githubusercontent.com/wiki/matwebapi/mwapi/imgs/Diagrama2.png">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/matwebapi/mwapi/imgs/Diagrama2.png)
