@@ -12,7 +12,7 @@
 ### **Arquitetura**
 
 - [Arquitetura](#)
-- [Como usar](#)
+- [Como usar](https://github.com/matwebapi/mwapi/wiki/Como-Usar)
 - [Documentação](#)
 - [Modelagem dos Dados](https://github.com/matwebapi/mwapi/wiki/Modelo-de-dados)
 
