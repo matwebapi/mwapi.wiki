@@ -10,7 +10,7 @@ Por exemplo, para a url `api/campi/` a classe `CampiViewSet` era responsável po
 
 ![Facade_purista](imgs/Facade_purista.png)
 
-### Facade implementado
+### Facade Django-Rest API
 
 ![Facade_implementado](imgs/Facade.png)
 
